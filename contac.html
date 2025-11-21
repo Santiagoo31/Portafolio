@@ -1,0 +1,65 @@
+    <!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portafolio</title>
+</head>
+<body>
+  <a href="index.html">Inicio</a> <a href="Producto.html">Producto</a>
+    <h1>Contáctame</h1>
+      <div>
+      <label for="nombre">Nombre completo:</label>
+        <input 
+            type="text" 
+            id="nombre" 
+            name="nombre" 
+            required 
+            minlength="3" 
+            maxlength="50"
+            placeholder="Santiago Orozco"
+            autocomplete="name">
+      </div>  
+        <div>  
+        <label for="email">Correo electrónico:</label>
+        <input 
+            type="email" 
+            id="email" 
+            name="email" 
+            required
+            placeholder="Santiago@ejemplo.com"
+            autocomplete="email">
+        </div>  
+        <div>
+          <label for="telefono">Teléfono:</label>
+        <input 
+            type="tel" 
+            id="telefono" 
+            name="telefono"
+            placeholder="+57 123 456 7890"
+            autocomplete="tel">
+       </div>  
+        <div>  
+        <label for="asunto">Asunto:</label>
+        <select id="asunto" name="asunto" required>
+            <option value="" disabled selected>Elige una opción</option>
+            <option value="proyecto">Quiero hablar de un proyecto</option>
+            <option value="colaboracion">Colaboración</option>
+            <option value="consulta">Consulta general</option>
+            <option value="otro">Otro</option>
+        </select>
+      </div>  
+        <div>
+      <label for="mensaje">Mensaje:</label>
+        <textarea 
+            id="mensaje" 
+            name="mensaje" 
+            required
+            placeholder="Hola, me gustaría hablar sobre..."></textarea>
+       </div>
+        <div>
+        <button type="submit">Enviar mensaje</button>
+        </div>  
+    </form>
+</body>
+</html>
